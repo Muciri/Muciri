@@ -29,7 +29,7 @@
 | **📝IDEs** | ![IDEs](https://skillicons.dev/icons?i=vscode,idea&theme=light) |
 | **🛠️Tools** | ![Tools](https://skillicons.dev/icons?i=git,github&theme=light) |
 | **📚 Currently Learning** | ![Learning](https://skillicons.dev/icons?i=django&theme=light) |
-| **🚀 Future Interests** | ![Future](https://skillicons.dev/icons?i=docker,kubernetes&theme=light) |
+| **🚀 Future Interests** | ![Future](https://skillicons.dev/icons?i=rust,tauri,docker,kubernetes&theme=light) |
 
 <div align="center">
     <img height=190 src="https://github-stats-extended.vercel.app/api?username=Muciri&show_icons=true&theme=dark&border_color=2f353d" alt="Davi's GitHub stats"/>
